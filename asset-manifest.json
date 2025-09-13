@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/artgallery07/static/css/main.21a7ec76.css",
+    "main.js": "/artgallery07/static/js/main.032068f1.js",
+    "static/js/453.19738bf6.chunk.js": "/artgallery07/static/js/453.19738bf6.chunk.js",
+    "index.html": "/artgallery07/index.html",
+    "main.21a7ec76.css.map": "/artgallery07/static/css/main.21a7ec76.css.map",
+    "main.032068f1.js.map": "/artgallery07/static/js/main.032068f1.js.map",
+    "453.19738bf6.chunk.js.map": "/artgallery07/static/js/453.19738bf6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.21a7ec76.css",
+    "static/js/main.032068f1.js"
+  ]
+}
